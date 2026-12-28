@@ -79,9 +79,9 @@ Trophies
 📈 Contribution Graph
 Contribution Graph
 
-📫 Connect With Me
-💼 LinkedIn: linkedin.com/in/madhavarao-moyya-6a03031a3
-📧 Email: moyyamadhav123@gmail.com
+📫 Connect With Me<br>
+💼 LinkedIn: linkedin.com/in/madhavarao-moyya-6a03031a3<br>
+📧 Email: moyyamadhav123@gmail.com<br>
 <div align="center">
 👀 Profile Views
 Profile Views
